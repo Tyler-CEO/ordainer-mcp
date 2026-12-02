@@ -1,0 +1,39 @@
+{
+  "name": "ordainer-mcp",
+  "version": "0.1.1",
+  "description": "Ordainer MCP server (local stdio): set up customers, plans and test keys, and read usage and decisions, from an AI agent. Test keys only.",
+  "mcpName": "ai.ordainer/mcp",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ordainer-mcp": "bin/ordainer-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test --test-concurrency=1 --test-timeout=60000 test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@modelcontextprotocol/client": "^2.4.0"
+  },
+  "homepage": "https://docs.ordainer.dev/",
+  "bugs": {
+    "email": "support@ordainer.ai"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ordainer/ordainer-mcp.git"
+  }
+}
